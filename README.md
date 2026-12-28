@@ -1,19 +1,17 @@
-# Ragnarok
-Multi Media Player that plays audiobooks, music, videos and more
 
+# **Ragnarok: Multi Media Player**  [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
 
-# **Rougarou: Windows Apps on SteamOS**  [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
+Origin: Ragnarök is the prophesied end-of-the-world apocalypse in Norse mythology—a cataclysmic battle that kills off most of the gods and monsters before the cosmos is reborn. **[more](https://en.wikipedia.org/wiki/Ragnar%C3%B6k)**
 
-Origin: The Rougarou is a werewolf-like shapeshifter from Cajun and Creole folklore in South Louisiana, rooted in the French loup-garou tradition **[more](https://en.wikipedia.org/wiki/Rougarou)**
-
-Description: Rougarou is a lightweight, portable application launcher designed to organize, archive, and run Windows standalone applications and tools .
+Description: Ragnarök is a multi media player that can play audiobooks, music, videos and so much more.
 
 ---
 
 **Key Features**
 
 * **100% Portable:** Runs directly without installation—perfect for USB drives and external storage.
-* **Organized Software Management:** Easily store, categorize, and launch portable apps from dedicated folders.
+* **Directory Navigation:** Easily navigate through collections of media files.
+* **App Integration:** Add appimages and tarballs in receptive folders .
 
 ---
 
