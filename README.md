@@ -3,7 +3,7 @@
 
 Origin: Ragnarök is the prophesied end-of-the-world apocalypse in Norse mythology—a cataclysmic battle that kills off most of the gods and monsters before the cosmos is reborn. **[more](https://en.wikipedia.org/wiki/Ragnar%C3%B6k)**
 
-Description: Ragnarök is a multi media player that can play audiobooks, music, videos and so much more.
+Description: Ragnarök is a multi media player that can play audiobooks, music, videos and many other files. Other files include pictures, PDF's and text which transforms the media player into an image viewer, comic reader or text book reader. 
 
 ---
 
@@ -11,25 +11,24 @@ Description: Ragnarök is a multi media player that can play audiobooks, music, 
 
 * **100% Portable:** Runs directly without installation—perfect for USB drives and external storage.
 * **Directory Navigation:** Easily navigate through collections of media files.
-* **App Integration:** Add appimages and tarballs in receptive folders .
+* **App Integration:** Add additional applications in appimages and tarballs folders 
 
 ---
 
 **Instructions**
 
-1. Create category folders in softwares, installations and xtras e.g. Audio, Video
-2. Add your applications into their respective categories.
-3. Ensure all applications in softwares and installations are compressed in `.zip` format.
-4. Select your desired category and navigate through it and select the desired application and assign it 
-5. Application inn the Xtras folder don't need to be compressed 
+1. Use Load button to load any folder with media content 
+2. Navigate through the folders and select the media
+3. Add additional applications in appimages or tarballs folders  
+
 
 ---
 
 ```mermaid
 graph TD
-    Rougarou["Rougarou/"] --> Softwares["Softwares/"]
-    Rougarou --> Installations["Installations/"]
-    Rougarou --> Xtras["Xtras/"]
+    Ragnarok["Ragnarok/"] --> AppImages["AppImages/"]
+    Ragnarok --> Tarballs["Tarballs/"]
+
 
 ```
 
@@ -39,13 +38,13 @@ graph TD
 **Project Guidelines**
 
 
-> 🚀 **Continuous improvement:** An ongoing effort to enhance Rougarou.
+> 🚀 **Continuous improvement:** An ongoing effort to enhance Ragnarök.
 > 
-> 📝 **Usage:** Rougarou is for personal use only.
+> 📝 **Usage:** Ragnarök  is for personal use only.
 >
-> 🆘 **Help:** If you have any issues with Balrog please reach out politely in GitHub Discussions.
+> 🆘 **Help:** If you have any issues with Ragnarök  please reach out politely in GitHub Discussions.
 >
-> 🛡️ **Security:** Rougarou is scanned with VirusTotal.
+> 🛡️ **Security:** Ragnarök is scanned with VirusTotal.
 
 
 <p align="center">
